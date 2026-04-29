@@ -1,0 +1,6 @@
+{
+  "name": "Fraud Contagion Engine",
+  "description": "Graph-based money mule detection and fraud visualization system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
